@@ -1,0 +1,13 @@
+# Build output
+build/
+dist/
+
+# NetBeans local/private project settings (machine-specific paths, server binding)
+nbproject/private/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editor
+*.swp
